@@ -22,15 +22,15 @@ ChromeOS Recovery Image Downloader is a simple tool to download official ChromeO
 
 <details>
   <summary><b>Table of Contents</b></summary>
-  
-  - [Features](#features)
-  - [Tech Stack](#tech-stack)
-  - [Getting Started](#getting-started)
-  - [Usage](#usage)
-  - [Contributing](#contributing)
-  - [Security](#security)
-  - [License](#license)
-  - [Credits](#credits)
+
+- [Features](#features)
+- [Tech Stack](#tech-stack)
+- [Getting Started](#getting-started)
+- [Usage](#usage)
+- [Contributing](#contributing)
+- [Security](#security)
+- [License](#license)
+- [Credits](#credits)
 
 </details>
 
@@ -102,12 +102,12 @@ This project is licensed under the [ISC License](./LICENSE). Copyright ©️ 202
 
 Made with ❤️ by [Mastered YT Aditya](https://github.com/MYTAditya).
 
-| Package Name | Copyright | License |
-| --- | --- | --- |
-| [Vue](https://vuejs.org) | 2018-present, Yuxi (Evan) You and Vue contributors | MIT License |
-| [Iconify for Vue](https://iconify.design) (`@iconify/vue`) | 2021-PRESENT Vjacheslav Trushkin | MIT License |
-| [Vite](https://vitejs.dev) | 2019-present, VoidZero Inc. and Vite contributors | MIT License |
-| [@vitejs/plugin-vue](https://github.com/vitejs/vite-plugin-vue) | 2019-present, Yuxi (Evan) You and Vite contributors | MIT License |
-| [ESLint](https://eslint.org) & [@eslint/js](https://eslint.org) | OpenJS Foundation and other contributors, &lt;www.openjsf.org&gt; | MIT License |
-| [eslint-plugin-vue](https://eslint.vuejs.org) | 2017 Toru Nagashima | MIT License |
-| [globals](https://www.npmjs.com/package/globals) | Sindre Sorhus &lt;sindresorhus@gmail.com&gt; (https://sindresorhus.com) | MIT License |
+| Package Name                                                    | Copyright                                                               | License     |
+| --------------------------------------------------------------- | ----------------------------------------------------------------------- | ----------- |
+| [Vue](https://vuejs.org)                                        | 2018-present, Yuxi (Evan) You and Vue contributors                      | MIT License |
+| [Iconify for Vue](https://iconify.design) (`@iconify/vue`)      | 2021-PRESENT Vjacheslav Trushkin                                        | MIT License |
+| [Vite](https://vitejs.dev)                                      | 2019-present, VoidZero Inc. and Vite contributors                       | MIT License |
+| [@vitejs/plugin-vue](https://github.com/vitejs/vite-plugin-vue) | 2019-present, Yuxi (Evan) You and Vite contributors                     | MIT License |
+| [ESLint](https://eslint.org) & [@eslint/js](https://eslint.org) | OpenJS Foundation and other contributors, &lt;www.openjsf.org&gt;       | MIT License |
+| [eslint-plugin-vue](https://eslint.vuejs.org)                   | 2017 Toru Nagashima                                                     | MIT License |
+| [globals](https://www.npmjs.com/package/globals)                | Sindre Sorhus &lt;sindresorhus@gmail.com&gt; (https://sindresorhus.com) | MIT License |
